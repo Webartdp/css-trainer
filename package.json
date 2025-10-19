@@ -1,0 +1,12 @@
+{
+  "name": "css-trainer",
+  "version": "1.0.0",
+  "description": "Интерактивный тренажер HTML/CSS с визуальной демонстрацией",
+  "type": "module",
+  "scripts": {
+    "start": "node ./server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}

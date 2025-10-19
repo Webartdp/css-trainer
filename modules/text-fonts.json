@@ -1,0 +1,8 @@
+{
+  "title": "Text & Fonts",
+  "properties": [
+    { "name": "Font Size", "css": "fontSize", "min": 8, "max": 72, "value": 20 },
+    { "name": "Letter Spacing", "css": "letterSpacing", "min": 0, "max": 10, "value": 0 },
+    { "name": "Line Height", "css": "lineHeight", "min": 1, "max": 3, "value": 1, "unit": "" }
+  ]
+}

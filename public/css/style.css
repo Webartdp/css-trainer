@@ -1,0 +1,93 @@
+body {
+  margin: 0;
+  font-family: "Inter", sans-serif;
+  background: #1e1e1e;
+  color: #ccc;
+}
+
+/* Главная страница */
+.menu {
+  max-width: 1000px;
+  margin: 60px auto;
+  text-align: center;
+}
+.menu h1 {
+  font-size: 2.5rem;
+  color: #58a6ff;
+}
+.menu p {
+  color: #888;
+  margin-bottom: 40px;
+}
+.modules {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 24px;
+}
+.card {
+  background: #252526;
+  border: 1px solid #333;
+  border-radius: 10px;
+  padding: 25px;
+  text-align: left;
+  transition: transform 0.2s ease;
+}
+.card:hover {
+  transform: translateY(-4px);
+  border-color: #58a6ff;
+}
+.card h3 {
+  color: #fff;
+  margin-top: 0;
+}
+.card p {
+  color: #888;
+  font-size: 0.9rem;
+}
+
+/* Тренажёр */
+.trainer {
+  display: flex;
+  height: 100vh;
+  background: #1e1e1e;
+  color: #ccc;
+}
+.controls {
+  width: 260px;
+  padding: 30px;
+  background: #252526;
+  border-right: 1px solid #333;
+  overflow-y: auto;
+}
+.controls label {
+  display: block;
+  margin: 15px 0;
+  font-size: 0.9rem;
+}
+.controls input[type="range"] {
+  width: 100%;
+}
+.preview {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+.box {
+  background: #007acc;
+  color: #fff;
+  padding: 20px;
+  border: 2px solid #333;
+  transition: all 0.2s ease;
+}
+pre {
+  background: #252526;
+  color: #9cdcfe;
+  padding: 15px;
+  width: 80%;
+  margin-top: 20px;
+  border-radius: 8px;
+  font-family: monospace;
+  font-size: 0.85rem;
+}

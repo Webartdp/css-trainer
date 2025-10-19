@@ -1,0 +1,7 @@
+{
+  "title": "Display & Flex",
+  "properties": [
+    { "name": "Gap", "css": "gap", "min": 0, "max": 100, "value": 10 },
+    { "name": "Justify Content (0=flex-start,100=flex-end)", "css": "justifyContent", "min": 0, "max": 100, "value": 50 }
+  ]
+}

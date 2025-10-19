@@ -1,0 +1,8 @@
+{
+  "title": "Margin & Padding",
+  "properties": [
+    { "name": "Margin", "css": "margin", "min": 0, "max": 100, "value": 20 },
+    { "name": "Padding", "css": "padding", "min": 0, "max": 100, "value": 20 },
+    { "name": "Border Width", "css": "borderWidth", "min": 0, "max": 20, "value": 2 }
+  ]
+}

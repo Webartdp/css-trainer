@@ -1,0 +1,7 @@
+{
+  "title": "Position",
+  "properties": [
+    { "name": "Top", "css": "top", "min": 0, "max": 100, "value": 0 },
+    { "name": "Left", "css": "left", "min": 0, "max": 100, "value": 0 }
+  ]
+}
